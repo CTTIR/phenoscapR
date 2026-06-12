@@ -3,8 +3,8 @@ Title: Read, Analyse, and Visualise Single-Cell Spatial Biology Data
 Version: 2.1.0
 Authors@R: c(
     person("R.", "Heller", email = "raban.heller@uni-ulm.de",
-           role = c("aut", "cre")),
-    person("Hanno", "Witte", role = "aut"))
+           role = c("aut", "cre", "cph")),
+    person("Hanno", "Witte", role = c("aut", "cph")))
 Description: Tools for reading, processing, analysing, and visualising
     single-cell spatial biology data from multiplexed imaging platforms.
     Provides functions to import cell segmentation outputs from common
