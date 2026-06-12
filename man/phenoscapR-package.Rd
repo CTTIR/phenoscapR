@@ -25,6 +25,7 @@ Useful links:
 Authors:
 \itemize{
   \item R. Heller \email{raban.heller@uni-ulm.de}
+  \item Hanno Witte
 }
 
 }
