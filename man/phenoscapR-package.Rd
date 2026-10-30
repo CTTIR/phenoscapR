@@ -20,12 +20,13 @@ Useful links:
 
 }
 \author{
-\strong{Maintainer}: R. Heller \email{raban.heller@uni-ulm.de} [copyright holder]
+\strong{Maintainer}: R. Heller \email{raban.heller@uni-ulm.de} (affiliation: Ulm University) [copyright holder]
 
 Authors:
 \itemize{
-  \item R. Heller \email{raban.heller@uni-ulm.de} [copyright holder]
-  \item Hanno Witte [copyright holder]
+  \item R. Heller \email{raban.heller@uni-ulm.de} (affiliation: Ulm University) [copyright holder]
+  \item E. Chteinberg (affiliation: Ulm University)
+  \item H. Witte (affiliation: Ulm University) [copyright holder]
 }
 
 }

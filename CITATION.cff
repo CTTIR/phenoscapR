@@ -5,8 +5,14 @@ title: 'phenoscapR: Read, Analyse, and Visualise Single-Cell Spatial Biology Dat
 authors:
 - family-names: Heller
   given-names: R.
+  affiliation: Ulm University
+- family-names: Chteinberg
+  given-names: E.
+  affiliation: Ulm University
 - family-names: Witte
-  given-names: Hanno
+  given-names: H.
+  affiliation: Ulm University
+version: 0.2.0
 repository-code: https://github.com/CTTIR/phenoscapR
 url: https://cttir.github.io/phenoscapR/
 license: MIT
