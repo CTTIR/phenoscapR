@@ -5,7 +5,7 @@ Authors@R: c(
     person("R.", "Heller", email = "raban.heller@uni-ulm.de",
            role = c("aut", "cre", "cph"),
            comment = c(affiliation = "Ulm University")),
-    person("E.", "Chteinberg", role = "aut",
+    person("E.", "Chteinberg", role = c("aut", "cph"),
            comment = c(ORCID = "0000-0002-9231-9291",
                        affiliation = "Ulm University")),
     person("H.", "Witte", role = c("aut", "cph"),
