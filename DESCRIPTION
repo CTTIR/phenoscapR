@@ -73,7 +73,7 @@ Suggests:
     songR,
     SpatialExperiment,
     SummarizedExperiment,
-    testthat (>= 3.0.0),
+    testthat (>= 3.1.7),
     thematic,
     uwot,
     withr
