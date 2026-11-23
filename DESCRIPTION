@@ -37,7 +37,7 @@ Imports:
     data.table,
     dbscan,
     digest,
-    ggplot2 (>= 3.0.0),
+    ggplot2 (>= 3.4.0),
     methods,
     stats,
     utils,
