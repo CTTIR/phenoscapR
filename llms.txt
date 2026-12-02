@@ -242,8 +242,7 @@ Bug reports and feature requests are welcome at
 
 ## Authors
 
-- **R. Heller** (author, maintainer; Ulm University) — [ORCID
-  ]()
+- **R. Heller** (author, maintainer; Ulm University) —
 - **E. Chteinberg** (author; Ulm University) — [ORCID
   0000-0002-9231-9291](https://orcid.org/0000-0002-9231-9291)
 - **H. Witte** (author; Ulm University) — [ORCID

@@ -3,7 +3,7 @@
 ## Authors
 
 - **[R. Heller](https://github.com/cttir)**. Author, maintainer,
-  copyright holder.   
+  copyright holder.  
   Ulm University
 
 - **[E.

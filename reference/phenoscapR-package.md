@@ -33,15 +33,13 @@ Useful links:
 
 ## Author
 
-**Maintainer**: R. Heller <raban.heller@uni-ulm.de>
-() (affiliation: Ulm
+**Maintainer**: R. Heller <raban.heller@uni-ulm.de> (affiliation: Ulm
 University) \[copyright holder\]
 
 Authors:
 
-- R. Heller <raban.heller@uni-ulm.de>
-  (affiliation: Ulm
-  University) \[copyright holder\]
+- R. Heller <raban.heller@uni-ulm.de> (affiliation: Ulm University)
+  \[copyright holder\]
 
 - E. Chteinberg ([ORCID](https://orcid.org/0000-0002-9231-9291))
   (affiliation: Ulm University) \[copyright holder\]
