@@ -6,27 +6,18 @@
   copyright holder.  
   Ulm University
 
-- **[E.
-  Chteinberg](https://www.uniklinik-ulm.de/en/pathologie/ueber-uns/team.html)**.
-  Author, copyright holder. [](https://orcid.org/0000-0002-9231-9291)  
-  Ulm University
-
-- **[H. Witte](https://github.com/cttir)**. Author, copyright holder.
-  [](https://orcid.org/0000-0001-5767-7125)  
-  Ulm University
-
 ## Citation
 
 Source:
 [`inst/CITATION`](https://github.com/CTTIR/phenoscapR/blob/main/inst/CITATION)
 
-R. Heller, E. Chteinberg, H. Witte (2026). phenoscapR: Read, Analyse,
-and Visualise Single-Cell Spatial Biology Data. R package version 1.0.1.
+R. Heller (2026). phenoscapR: Read, Analyse, and Visualise Single-Cell
+Spatial Biology Data. R package version 1.0.1.
 https://cttir.github.io/phenoscapR/
 
     @Manual{,
       title = {phenoscapR: Read, Analyse, and Visualise Single-Cell Spatial Biology Data},
-      author = {R. Heller and E. Chteinberg and H. Witte},
+      author = {R. Heller},
       year = {2026},
       note = {R package version 1.0.1},
       url = {https://cttir.github.io/phenoscapR/},

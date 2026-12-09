@@ -243,10 +243,6 @@ Bug reports and feature requests are welcome at
 ## Authors
 
 - **R. Heller** (author, maintainer; Ulm University) —
-- **E. Chteinberg** (author; Ulm University) — [ORCID
-  0000-0002-9231-9291](https://orcid.org/0000-0002-9231-9291)
-- **H. Witte** (author; Ulm University) — [ORCID
-  0000-0001-5767-7125](https://orcid.org/0000-0001-5767-7125)
 
 ## Citation
 
@@ -255,14 +251,14 @@ Bug reports and feature requests are welcome at
 citation("phenoscapR")
 ```
 
-> R. Heller, E. Chteinberg, H. Witte (2026). phenoscapR: Read, Analyse,
-> and Visualise Single-Cell Spatial Biology Data. R package version
-> 1.0.1. <https://cttir.github.io/phenoscapR/>
+> R. Heller (2026). phenoscapR: Read, Analyse, and Visualise Single-Cell
+> Spatial Biology Data. R package version 1.0.1.
+> <https://cttir.github.io/phenoscapR/>
 
 ``` bibtex
 @Manual{,
   title = {phenoscapR: Read, Analyse, and Visualise Single-Cell Spatial Biology Data},
-  author = {R. Heller and E. Chteinberg and H. Witte},
+  author = {R. Heller},
   year = {2026},
   note = {R package version 1.0.1},
   url = {https://cttir.github.io/phenoscapR/},
@@ -271,7 +267,7 @@ citation("phenoscapR")
 
 ## Licence
 
-MIT © R. Heller, E. Chteinberg and H. Witte
+MIT © R. Heller
 
 ## Branding
 
