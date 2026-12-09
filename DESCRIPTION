@@ -3,7 +3,7 @@ Title: Read, Analyse, and Visualise Single-Cell Spatial Biology Data
 Version: 1.0.1
 Authors@R: 
     person("R.", "Heller", , "raban.heller@uni-ulm.de", role = c("aut", "cre", "cph"),
-           comment = c(affiliation = "Ulm University"))
+           comment = c(affiliation = "Ulm University; Technische Universität Berlin; Charité – Universitätsmedizin Berlin"))
 Description: Tools for importing, processing, analysing, and visualising
     single-cell spatial biology data from multiplexed imaging platforms.
     Supports cell-table quality control, marker normalisation, phenotype
