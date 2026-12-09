@@ -6,14 +6,6 @@ authors:
 - family-names: Heller
   given-names: R.
   affiliation: Ulm University
-- family-names: Chteinberg
-  given-names: E.
-  orcid: https://orcid.org/0000-0002-9231-9291
-  affiliation: Ulm University
-- family-names: Witte
-  given-names: H.
-  orcid: https://orcid.org/0000-0001-5767-7125
-  affiliation: Ulm University
 version: 1.0.1
 doi: 10.5281/zenodo.21889952
 repository-code: https://github.com/CTTIR/phenoscapR
