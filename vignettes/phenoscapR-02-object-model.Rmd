@@ -52,7 +52,8 @@ knitr::opts_chunk$set(
 ## Overview
 
 The **`SpatialCellData`** S4 class is the central data container in
-phenoscapR. It keeps everything about an experiment in one object:
+phenoscapR. All information pertaining to an experiment is retained in a
+single object:
 
 | Slot | Type | Contents |
 |------|------|----------|
@@ -71,8 +72,8 @@ describe the same set of cells in the same order.
 
 ### From raw matrices
 
-Use `CreateSpatialObject()` when you already have a counts matrix and a
-coordinate table:
+If a counts matrix and a coordinate table are available, use
+`CreateSpatialObject()`:
 
 ```{r create}
 library(phenoscapR)
@@ -107,8 +108,8 @@ obj <- ReadSpatial("path/to/csv_dir/")
 
 ## A worked object
 
-The rest of this vignette uses the bundled two-sample example so every line
-runs:
+All subsequent examples can be run with the two-sample data set supplied with
+the package:
 
 ```{r example}
 data(phenoscapR_example)
@@ -148,8 +149,8 @@ head(spe[["phenotype_true"]])
 ```
 
 `Idents()` returns the active identity — phenotype labels when present,
-otherwise sample identities. Here we promote the ground-truth populations to
-the active phenotype:
+otherwise sample identities. The ground-truth populations are specified as the
+active phenotype:
 
 ```{r idents}
 spe@meta_data$phenotype <- spe@meta_data$phenotype_true
