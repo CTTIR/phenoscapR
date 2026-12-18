@@ -109,10 +109,10 @@
 <div class="section level2">
 <h2 id="overview">Overview<a class="anchor" aria-label="anchor" href="#overview"></a>
 </h2>
-<p><strong>phenoscapR</strong> takes you from a raw multiplexed-imaging
-cell-segmentation table all the way to publication-ready spatial
-statistics and figures. The workflow mirrors the way single-cell
-analysts already think:</p>
+<p>In <strong>phenoscapR</strong>, publication-ready spatial statistics
+and figures are derived from a raw cell-segmentation table obtained by
+multiplexed imaging. The workflow mirrors the way single-cell analysts
+already think:</p>
 <ol style="list-style-type: decimal">
 <li>
 <strong>Read</strong> segmentation output into a
@@ -129,12 +129,13 @@ phenotypes</li>
 <li>
 <strong>Visualise</strong> every step</li>
 </ol>
-<p>Every function comes in two flavours: a high-level <strong>S4
-interface</strong> that takes and returns a <code>SpatialCellData</code>
-object (used throughout this vignette), and a low-level
-<strong><code>data.table</code> interface</strong>
-(<code><a href="../reference/read_spatial.html">read_spatial()</a></code>, <code><a href="../reference/qc_filter.html">qc_filter()</a></code>, …) for
-scripting. They share one compute engine, so results are identical.</p>
+<p>Two interfaces are available for each function. The high-level
+<strong>S4 interface</strong> accepts and returns a
+<code>SpatialCellData</code> object and is used throughout this
+vignette. The low-level <strong><code>data.table</code>
+interface</strong> (<code><a href="../reference/read_spatial.html">read_spatial()</a></code>,
+<code><a href="../reference/qc_filter.html">qc_filter()</a></code>, …) is available for scripting. They share one
+compute engine, so results are identical.</p>
 </div>
 <div class="section level2">
 <h2 id="the-bundled-example-dataset">The bundled example dataset<a class="anchor" aria-label="anchor" href="#the-bundled-example-dataset"></a>
@@ -142,8 +143,8 @@ scripting. They share one compute engine, so results are identical.</p>
 <p>The package ships <code>phenoscapR_example</code>, a fully synthetic
 two-sample tonsil assay with planted spatial niches (a B-cell follicle,
 an overlapping T-cell zone, an epithelial region, and scattered
-macrophages). It lets every example here run without downloading
-anything.</p>
+macrophages). All examples can therefore be run without additional
+downloads.</p>
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://github.com/CTTIR/phenoscapR" class="external-link">phenoscapR</a></span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/utils/data.html" class="external-link">data</a></span><span class="op">(</span><span class="va">phenoscapR_example</span><span class="op">)</span></span>
@@ -176,8 +177,8 @@ and import details.</p>
 <h2 id="quality-control">1. Quality control<a class="anchor" aria-label="anchor" href="#quality-control"></a>
 </h2>
 <p><code><a href="../reference/QCFilter.html">QCFilter()</a></code> removes implausibly small or large cells and,
-optionally, cells outside an intensity band. We work on a copy so the
-original stays intact.</p>
+optionally, cells outside an intensity band. The analysis is performed
+on a copy to preserve the original.</p>
 <div class="sourceCode" id="cb3"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">obj</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/QCFilter.html">QCFilter</a></span><span class="op">(</span><span class="va">phenoscapR_example</span>, min_area <span class="op">=</span> <span class="fl">20</span>, max_area <span class="op">=</span> <span class="fl">1000</span><span class="op">)</span></span>
 <span><span class="va">obj</span></span>
@@ -229,8 +230,8 @@ standard deviation above the marker’s mean”.
 <span><span class="co">#&gt; 4  tonsil_A       CD68+    36   0.112500</span></span>
 <span><span class="co">#&gt; 5  tonsil_A        CD3+    11   0.034375</span></span>
 <span><span class="co">#&gt; 6  tonsil_A CD4+/FoxP3+     6   0.018750</span></span></code></pre></div>
-<p>For the rest of this vignette we use the curated ground-truth
-populations so the figures stay easy to read:</p>
+<p>To facilitate interpretation of the figures, the curated ground-truth
+populations are used in the subsequent examples:</p>
 <div class="sourceCode" id="cb7"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">obj</span><span class="op">@</span><span class="va">meta_data</span><span class="op">$</span><span class="va">phenotype</span> <span class="op">&lt;-</span> <span class="va">obj</span><span class="op">@</span><span class="va">meta_data</span><span class="op">$</span><span class="va">phenotype_true</span></span></code></pre></div>
 <p><code><a href="../reference/CompositionPlot.html">CompositionPlot()</a></code> shows phenotype proportions per

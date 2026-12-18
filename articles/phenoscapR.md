@@ -14,10 +14,10 @@ experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](h
 
 ## Overview
 
-**phenoscapR** takes you from a raw multiplexed-imaging
-cell-segmentation table all the way to publication-ready spatial
-statistics and figures. The workflow mirrors the way single-cell
-analysts already think:
+In **phenoscapR**, publication-ready spatial statistics and figures are
+derived from a raw cell-segmentation table obtained by multiplexed
+imaging. The workflow mirrors the way single-cell analysts already
+think:
 
 1.  **Read** segmentation output into a `SpatialCellData` object
 2.  **Quality-control** cells by area and intensity
@@ -26,21 +26,21 @@ analysts already think:
 5.  **Analyse** the spatial arrangement of those phenotypes
 6.  **Visualise** every step
 
-Every function comes in two flavours: a high-level **S4 interface** that
-takes and returns a `SpatialCellData` object (used throughout this
-vignette), and a low-level **`data.table` interface**
+Two interfaces are available for each function. The high-level **S4
+interface** accepts and returns a `SpatialCellData` object and is used
+throughout this vignette. The low-level **`data.table` interface**
 ([`read_spatial()`](https://cttir.github.io/phenoscapR/reference/read_spatial.md),
 [`qc_filter()`](https://cttir.github.io/phenoscapR/reference/qc_filter.md),
-…) for scripting. They share one compute engine, so results are
-identical.
+…) is available for scripting. They share one compute engine, so results
+are identical.
 
 ## The bundled example dataset
 
 The package ships `phenoscapR_example`, a fully synthetic two-sample
 tonsil assay with planted spatial niches (a B-cell follicle, an
 overlapping T-cell zone, an epithelial region, and scattered
-macrophages). It lets every example here run without downloading
-anything.
+macrophages). All examples can therefore be run without additional
+downloads.
 
 ``` r
 
@@ -79,7 +79,8 @@ table(phenoscapR_example$sample_id, phenoscapR_example$phenotype_true)
 
 [`QCFilter()`](https://cttir.github.io/phenoscapR/reference/QCFilter.md)
 removes implausibly small or large cells and, optionally, cells outside
-an intensity band. We work on a copy so the original stays intact.
+an intensity band. The analysis is performed on a copy to preserve the
+original.
 
 ``` r
 
@@ -145,8 +146,8 @@ head(PhenotypeSummary(obj))
 #> 6  tonsil_A CD4+/FoxP3+     6   0.018750
 ```
 
-For the rest of this vignette we use the curated ground-truth
-populations so the figures stay easy to read:
+To facilitate interpretation of the figures, the curated ground-truth
+populations are used in the subsequent examples:
 
 ``` r
 

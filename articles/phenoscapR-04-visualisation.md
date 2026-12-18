@@ -14,10 +14,10 @@ experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](h
 
 ## Overview
 
-Every phenoscapR plotting function returns a **ggplot** object, so you
-can add themes, facets, or annotations as usual, and they all draw from
-the global palette system for consistent colours across a figure panel.
-This gallery shows each one on the bundled example data.
+Each plotting function in phenoscapR returns a **ggplot** object to
+which themes, facets or annotations can be added. All functions use the
+global palette system to maintain consistent colours across a figure
+panel. Each function is illustrated with the supplied example data.
 
 ``` r
 
@@ -206,7 +206,7 @@ phenotype.](phenoscapR-04-visualisation_files/figure-html/umap-1.png)
 
 ## Theming and palettes
 
-Because each plot is a plain ggplot, standard customisation just works:
+Each plot is a standard ggplot and can be modified accordingly:
 
 ``` r
 

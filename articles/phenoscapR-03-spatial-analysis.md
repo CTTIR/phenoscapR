@@ -14,9 +14,8 @@ experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](h
 
 ## Overview
 
-Beyond nearest neighbours and density, phenoscapR provides a suite of
-point- pattern statistics for asking *how* cells are spatially
-organised:
+In addition to nearest neighbours and density, phenoscapR provides
+point-pattern statistics to assess *how* cells are spatially organised:
 
 - **Neighbourhood enrichment** — do phenotype pairs co-localise more
   than chance?
@@ -64,9 +63,10 @@ a
 
 ## Neighbourhood enrichment
 
-A permutation test: it shuffles phenotype labels many times and asks
-whether each phenotype pair is observed as neighbours more (positive z)
-or less (negative z) often than the shuffles. The planted B-cell
+For the permutation test, the phenotype labels are repeatedly shuffled.
+For each phenotype pair, the observed frequency of neighbouring cells is
+compared with that obtained after shuffling. A positive z indicates a
+higher frequency and a negative z a lower frequency. The planted B-cell
 follicle shows up as strong B–B self-enrichment. The reported p-value is
 the two-sided normal approximation of the z-score, not a permutation
 tail probability, so it can be far smaller than one over the number of
@@ -156,9 +156,10 @@ MoransI(a, feature = "CD20", radius = 50)
 
 ## Quadrat analysis
 
-A fast omnibus test: tile the window into an `nx × ny` grid, count cells
-per tile, and compare to a uniform expectation with a chi-squared test.
-The variance-to-mean ratio (`VMR`) exceeds 1 for clustered patterns.
+For a rapid omnibus test, divide the window into an `nx × ny` grid,
+count the cells in each tile and compare the observed counts with a
+uniform expectation using a chi-squared test. The variance-to-mean ratio
+(`VMR`) exceeds 1 for clustered patterns.
 
 ``` r
 

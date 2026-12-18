@@ -15,7 +15,8 @@ experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](h
 ## Overview
 
 The **`SpatialCellData`** S4 class is the central data container in
-phenoscapR. It keeps everything about an experiment in one object:
+phenoscapR. All information pertaining to an experiment is retained in a
+single object:
 
 | Slot | Type | Contents |
 |----|----|----|
@@ -34,9 +35,8 @@ always describe the same set of cells in the same order.
 
 ### From raw matrices
 
-Use
-[`CreateSpatialObject()`](https://cttir.github.io/phenoscapR/reference/CreateSpatialObject.md)
-when you already have a counts matrix and a coordinate table:
+If a counts matrix and a coordinate table are available, use
+[`CreateSpatialObject()`](https://cttir.github.io/phenoscapR/reference/CreateSpatialObject.md):
 
 ``` r
 
@@ -79,8 +79,8 @@ obj <- ReadSpatial("path/to/csv_dir/")
 
 ## A worked object
 
-The rest of this vignette uses the bundled two-sample example so every
-line runs:
+All subsequent examples can be run with the two-sample data set supplied
+with the package:
 
 ``` r
 
@@ -163,7 +163,7 @@ head(spe[["phenotype_true"]])
 
 [`Idents()`](https://cttir.github.io/phenoscapR/reference/Idents.md)
 returns the active identity — phenotype labels when present, otherwise
-sample identities. Here we promote the ground-truth populations to the
+sample identities. The ground-truth populations are specified as the
 active phenotype:
 
 ``` r

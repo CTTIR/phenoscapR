@@ -109,8 +109,8 @@
 <div class="section level2">
 <h2 id="overview">Overview<a class="anchor" aria-label="anchor" href="#overview"></a>
 </h2>
-<p>Beyond nearest neighbours and density, phenoscapR provides a suite of
-point- pattern statistics for asking <em>how</em> cells are spatially
+<p>In addition to nearest neighbours and density, phenoscapR provides
+point-pattern statistics to assess <em>how</em> cells are spatially
 organised:</p>
 <ul>
 <li>
@@ -168,13 +168,14 @@ sample-aware and need no subsetting.)</p>
 <div class="section level2">
 <h2 id="neighbourhood-enrichment">Neighbourhood enrichment<a class="anchor" aria-label="anchor" href="#neighbourhood-enrichment"></a>
 </h2>
-<p>A permutation test: it shuffles phenotype labels many times and asks
-whether each phenotype pair is observed as neighbours more (positive z)
-or less (negative z) often than the shuffles. The planted B-cell
-follicle shows up as strong B–B self-enrichment. The reported p-value is
-the two-sided normal approximation of the z-score, not a permutation
-tail probability, so it can be far smaller than one over the number of
-shuffles.</p>
+<p>For the permutation test, the phenotype labels are repeatedly
+shuffled. For each phenotype pair, the observed frequency of
+neighbouring cells is compared with that obtained after shuffling. A
+positive z indicates a higher frequency and a negative z a lower
+frequency. The planted B-cell follicle shows up as strong B–B
+self-enrichment. The reported p-value is the two-sided normal
+approximation of the z-score, not a permutation tail probability, so it
+can be far smaller than one over the number of shuffles.</p>
 <div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">ne</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/NeighbourhoodEnrichment.html">NeighbourhoodEnrichment</a></span><span class="op">(</span><span class="va">a</span>, radius <span class="op">=</span> <span class="fl">40</span>, n_perm <span class="op">=</span> <span class="fl">199</span>, seed <span class="op">=</span> <span class="fl">1</span><span class="op">)</span></span>
 <span><span class="va">ne</span><span class="op">[</span><span class="fu"><a href="https://rdrr.io/r/base/order.html" class="external-link">order</a></span><span class="op">(</span><span class="op">-</span><span class="va">ne</span><span class="op">$</span><span class="va">z_score</span><span class="op">)</span>, <span class="op">]</span><span class="op">[</span><span class="fl">1</span><span class="op">:</span><span class="fl">6</span>, <span class="op">]</span></span>
@@ -249,10 +250,11 @@ like CD20, concentrated in the follicle, autocorrelates strongly
 <div class="section level2">
 <h2 id="quadrat-analysis">Quadrat analysis<a class="anchor" aria-label="anchor" href="#quadrat-analysis"></a>
 </h2>
-<p>A fast omnibus test: tile the window into an <code>nx × ny</code>
-grid, count cells per tile, and compare to a uniform expectation with a
-chi-squared test. The variance-to-mean ratio (<code>VMR</code>) exceeds
-1 for clustered patterns.</p>
+<p>For a rapid omnibus test, divide the window into an
+<code>nx × ny</code> grid, count the cells in each tile and compare the
+observed counts with a uniform expectation using a chi-squared test. The
+variance-to-mean ratio (<code>VMR</code>) exceeds 1 for clustered
+patterns.</p>
 <div class="sourceCode" id="cb6"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">qa</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/QuadratAnalysis.html">QuadratAnalysis</a></span><span class="op">(</span><span class="va">a</span>, nx <span class="op">=</span> <span class="fl">5</span>, ny <span class="op">=</span> <span class="fl">5</span><span class="op">)</span></span>
 <span><span class="va">qa</span><span class="op">[</span><span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"chi_sq"</span>, <span class="st">"p_value"</span>, <span class="st">"VMR"</span><span class="op">)</span><span class="op">]</span></span>

@@ -12,10 +12,10 @@ MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](https://opensource.or
 [![Lifecycle:
 experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
 
-This vignette tours the capabilities added beyond the core workflow: a
-coherent result API, higher-order spatial structure, rigorous
-statistics, unsupervised phenotyping, differential testing, platform
-readers, and ecosystem interop.
+The following capabilities extend the core workflow: a coherent result
+API, higher-order spatial structure, rigorous statistics, unsupervised
+phenotyping, differential testing, platform readers, and ecosystem
+interop.
 
 ``` r
 
@@ -146,10 +146,10 @@ data.](phenoscapR-05-advanced_files/figure-html/pca-1.png)
 ### Cellular neighbourhoods (niches)
 
 Cluster cells by the phenotype composition of their local neighbourhood.
-Cell subsetting retains these labels as frozen annotations from the
-cohort fit, so the tissue maps below show that original fit. Recompute
-neighbourhoods or domains after filtering if the aim is to describe the
-changed cell population.
+When cells are selected, the original cohort labels are retained as
+frozen annotations. The tissue maps therefore represent the original
+fit. Recompute neighbourhoods or domains after filtering if the aim is
+to describe the changed cell population.
 
 ``` r
 
