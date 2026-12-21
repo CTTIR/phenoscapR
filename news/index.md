@@ -1,8 +1,12 @@
 # Changelog
 
-## phenoscapR 1.0.1
+## phenoscapR 1.0.0
 
-### Bug fixes
+This is the first CRAN and Zenodo release of phenoscapR.
+
+### Development version 1.0.1
+
+#### Bug fixes
 
 - [`NeighbourhoodEnrichment()`](https://cttir.github.io/phenoscapR/reference/NeighbourhoodEnrichment.md)
   validates the radius, the permutation count (at least two) and the
@@ -139,7 +143,7 @@
   enrichment heatmap keeps finite colour limits when z-scores are
   unavailable.
 
-### Input validation
+#### Input validation
 
 - Marker selections name the markers that do not exist.
   [`NormaliseData()`](https://cttir.github.io/phenoscapR/reference/NormaliseData.md),
@@ -223,7 +227,7 @@
   report an empty file and a path that is not one character string with
   a clear message.
 
-### Documentation
+#### Documentation
 
 - [`RipleysK()`](https://cttir.github.io/phenoscapR/reference/RipleysK.md)
   and
@@ -246,7 +250,7 @@
   are unchanged. The Self-Organizing Nebulous Growths algorithm keeps
   the name under which Senanayake et al. (2021) published it.
 
-### Packaging
+#### Packaging
 
 - The minimum ‘ggplot2’ version is 3.5.0 rather than 3.0.0: the
   manuscript theme and the logarithmic axes use minor axis ticks, which
@@ -256,7 +260,7 @@
   that Zenodo expects (“Heller, R.”), matching the author names of
   `inst/CITATION` and `CITATION.cff`.
 
-## phenoscapR 1.0.0
+### Development version 1.0.0
 
 - Cap radius-search neighbour estimates before integer conversion so
   large valid radii remain usable. Ripley and pair-correlation

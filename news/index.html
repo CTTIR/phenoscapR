@@ -15,7 +15,7 @@
     <!-- Standard logo aliases contain the named v5 light and dark hexes. -->
     <a class="navbar-brand me-2" href="../index.html"><img src="../logo.svg" alt="" class="themakr-navbar-logo" data-cttir-dark-src="../reference/figures/logo-dark.svg">phenoscapR</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">1.0.1</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">1.0.0</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -48,9 +48,12 @@
     </div>
 
     <div class="section level2">
-<h2 class="pkg-version" data-toc-text="1.0.1" id="phenoscapr-101">phenoscapR 1.0.1<a class="anchor" aria-label="anchor" href="#phenoscapr-101"></a></h2>
+<h2 class="pkg-version" data-toc-text="1.0.0" id="phenoscapr-100">phenoscapR 1.0.0<a class="anchor" aria-label="anchor" href="#phenoscapr-100"></a></h2>
+<p>This is the first CRAN and Zenodo release of phenoscapR.</p>
 <div class="section level3">
-<h3 id="bug-fixes-1-0-1">Bug fixes<a class="anchor" aria-label="anchor" href="#bug-fixes-1-0-1"></a></h3>
+<h3 id="development-version-1-0-0">Development version 1.0.1<a class="anchor" aria-label="anchor" href="#development-version-1-0-0"></a></h3>
+<div class="section level4">
+<h4 id="bug-fixes-1-0-0">Bug fixes<a class="anchor" aria-label="anchor" href="#bug-fixes-1-0-0"></a></h4>
 <ul><li>
 <code><a href="../reference/NeighbourhoodEnrichment.html">NeighbourhoodEnrichment()</a></code> validates the radius, the permutation count (at least two) and the seed before any random draw, and requires a complete, nonblank phenotype label for every cell; cells with a missing label used to be dropped from the counts while still being permuted. When the permuted counts of a phenotype pair do not vary, its z-score and p-value are now unavailable (<code>NA</code>) if the observed count differs from them, instead of the neutral <code>z = 0</code>, <code>p = 1</code>; a matching count stays neutral. This is the convention <code>InteractionMatrix(method = "permutation")</code> already follows. The help page, the printed summary and the spatial-analysis vignette state that the p-value is a normal approximation of the z-score.</li>
 <li>
@@ -85,8 +88,8 @@
 <code><a href="../reference/FeaturePlot.html">FeaturePlot()</a></code>, <code><a href="../reference/ViolinPlot.html">ViolinPlot()</a></code>, <code><a href="../reference/BoxPlot.html">BoxPlot()</a></code>, <code><a href="../reference/RidgePlot.html">RidgePlot()</a></code> and <code><a href="../reference/DotPlot.html">DotPlot()</a></code> build an empty plot for an object without cells instead of failing while assembling their data; <code><a href="../reference/MarkerHeatmap.html">MarkerHeatmap()</a></code> reports that there is no phenotype to summarise.</li>
 <li>Summaries of Ripley’s K, the pair correlation function and cross nearest-neighbour distances print without warnings when values are unavailable, the per-sample summary accepts an empty result, and the enrichment heatmap keeps finite colour limits when z-scores are unavailable.</li>
 </ul></div>
-<div class="section level3">
-<h3 id="input-validation-1-0-1">Input validation<a class="anchor" aria-label="anchor" href="#input-validation-1-0-1"></a></h3>
+<div class="section level4">
+<h4 id="input-validation-1-0-0">Input validation<a class="anchor" aria-label="anchor" href="#input-validation-1-0-0"></a></h4>
 <ul><li>Marker selections name the markers that do not exist. <code><a href="../reference/NormaliseData.html">NormaliseData()</a></code>, <code><a href="../reference/normalise_markers.html">normalise_markers()</a></code>, <code><a href="../reference/RunPCA.html">RunPCA()</a></code>, <code><a href="../reference/SpatialDomains.html">SpatialDomains()</a></code>, <code><a href="../reference/MarkerHeatmap.html">MarkerHeatmap()</a></code> and <code><a href="../reference/plot_heatmap.html">plot_heatmap()</a></code> used to drop a misspelt marker without any signal, so <code>NormaliseData(obj, markers = "typo")</code> returned the raw values silently. They now warn and continue with the markers that were found; <code><a href="../reference/SpatialDomains.html">SpatialDomains()</a></code> stops when none remains. <code><a href="../reference/FeaturePlot.html">FeaturePlot()</a></code>, <code><a href="../reference/ViolinPlot.html">ViolinPlot()</a></code>, <code><a href="../reference/BoxPlot.html">BoxPlot()</a></code>, <code><a href="../reference/RidgePlot.html">RidgePlot()</a></code> and <code><a href="../reference/DotPlot.html">DotPlot()</a></code> warn in the same way about features that do not exist, and <code><a href="../reference/HistogramPlot.html">HistogramPlot()</a></code> and <code><a href="../reference/QCPlot.html">QCPlot()</a></code> warn when the optional <code>group_by</code> or <code>colour_by</code> column does not exist instead of drawing an ungrouped plot silently.</li>
 <li>
 <code><a href="../reference/QCFilter.html">QCFilter()</a></code> and <code><a href="../reference/qc_filter.html">qc_filter()</a></code> require each threshold to be <code>NULL</code> or one non-missing number. A missing or non-numeric threshold used to remove every cell without a message. <code>min_intensity = NULL</code> now applies no lower limit, as for the other thresholds, instead of returning no cells.</li>
@@ -102,21 +105,21 @@
 <li>
 <code><a href="../reference/read_spatial.html">read_spatial()</a></code> and <code><a href="../reference/ReadSpatial.html">ReadSpatial()</a></code> report an empty file and a path that is not one character string with a clear message.</li>
 </ul></div>
-<div class="section level3">
-<h3 id="documentation-1-0-1">Documentation<a class="anchor" aria-label="anchor" href="#documentation-1-0-1"></a></h3>
+<div class="section level4">
+<h4 id="documentation-1-0-0">Documentation<a class="anchor" aria-label="anchor" href="#documentation-1-0-0"></a></h4>
 <ul><li>
 <code><a href="../reference/RipleysK.html">RipleysK()</a></code> and <code><a href="../reference/MoransI.html">MoransI()</a></code> cite their primary sources in the help pages, and <code><a href="../reference/RipleysK.html">RipleysK()</a></code> and <code><a href="../reference/PairCorrelation.html">PairCorrelation()</a></code> state the estimators as implemented (intensity estimate, edge handling). The new help topic <code><a href="../reference/phenoscapR-results.html">?"phenoscapR-results"</a></code> documents the result classes of the spatial statistics and their <code><a href="https://rdrr.io/r/base/print.html" class="external-link">print()</a></code> and <code><a href="https://ggplot2.tidyverse.org/reference/autoplot.html" class="external-link">autoplot()</a></code> methods.</li>
 <li>Help pages and the README use British spelling throughout (“summarise”, “normalised”, “authorise”, “licence”); function names such as <code><a href="../reference/SummarizeFixedGrid.html">SummarizeFixedGrid()</a></code> are unchanged. The Self-Organizing Nebulous Growths algorithm keeps the name under which Senanayake et al. (2021) published it.</li>
 </ul></div>
-<div class="section level3">
-<h3 id="packaging-1-0-1">Packaging<a class="anchor" aria-label="anchor" href="#packaging-1-0-1"></a></h3>
+<div class="section level4">
+<h4 id="packaging-1-0-0">Packaging<a class="anchor" aria-label="anchor" href="#packaging-1-0-0"></a></h4>
 <ul><li>The minimum ‘ggplot2’ version is 3.5.0 rather than 3.0.0: the manuscript theme and the logarithmic axes use minor axis ticks, which older versions do not have, and plots and themes set line widths through the <code>linewidth</code> argument.</li>
 <li>
 <code>.zenodo.json</code> gives the creators in the “family name, initial” form that Zenodo expects (“Heller, R.”), matching the author names of <code>inst/CITATION</code> and <code>CITATION.cff</code>.</li>
 </ul></div>
 </div>
-    <div class="section level2">
-<h2 class="pkg-version" data-toc-text="1.0.0" id="phenoscapr-100">phenoscapR 1.0.0<a class="anchor" aria-label="anchor" href="#phenoscapr-100"></a></h2>
+<div class="section level3">
+<h3 id="development-version-1-0-0-1">Development version 1.0.0<a class="anchor" aria-label="anchor" href="#development-version-1-0-0-1"></a></h3>
 <ul><li><p>Cap radius-search neighbour estimates before integer conversion so large valid radii remain usable. Ripley and pair-correlation calculations now reject undefined zero-area planar windows rather than report artificial dispersion; the existing target-filtered bounding-box window convention is documented.</p></li>
 <li><p>Treat machine-precision Moran permutation ties consistently, preserving two-sided theoretical-expectation centring and the Monte Carlo correction. Numerically constant sampled nulls no longer produce artificial z-scores or scale-dependent tail probabilities.</p></li>
 <li><p>Preserve extra Seurat coordinate annotations by cell-name mapping while exporting only named x/y to the spatial reduction; refuse conflicting metadata instead of overwriting it. SpatialExperiment retains named numeric dimensions across reordered columns and rejects ambiguous names or non-numeric coordinate annotations explicitly.</p></li>
@@ -145,6 +148,7 @@
 <li><p>Vignette plots have descriptive text alternatives. The documentation site retains scientific plot colours and readable code text in both themes.</p></li>
 <li><p>The <code><a href="../reference/RunSONG.html">RunSONG()</a></code> example runs again (in <code>\donttest{}</code>, only when the optional songR package is installed), and the <code><a href="../reference/SetPalette.html">SetPalette()</a></code> example restores the previous palette option.</p></li>
 </ul></div>
+</div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="0.2.0" id="phenoscapr-020">phenoscapR 0.2.0<a class="anchor" aria-label="anchor" href="#phenoscapr-020"></a></h2>
 <ul><li>Normalisation preserves empty and all-missing markers without warnings. Quantile normalisation assigns a sole observed value 0.5, consistently with a constant marker, instead of producing <code>NaN</code>.</li>
@@ -359,7 +363,7 @@
 
 
     <footer><div class="pkgdown-footer-left">
-  <p>Developed by <a href="https://github.com/cttir" class="external-link">R. Heller</a>.</p>
+  <p>Developed by <a href="https://github.com/cttir" class="external-link">R. Heller</a>, Emil Chteinberg, Hanno Witte.</p>
 </div>
 
 <div class="pkgdown-footer-center themakr-footer-suite">
