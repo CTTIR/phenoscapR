@@ -5,8 +5,17 @@ title: 'phenoscapR: Read, Analyse, and Visualise Single-Cell Spatial Biology Dat
 authors:
 - family-names: Heller
   given-names: R.
-  affiliation: "Ulm University"
-version: 1.0.1
+  affiliation: Ulm University
+  orcid: "https://orcid.org/0000-0001-8006-9742"
+- family-names: Chteinberg
+  given-names: Emil
+  affiliation: Ulm University
+  orcid: "https://orcid.org/0000-0002-9231-9291"
+- family-names: Witte
+  given-names: Hanno
+  affiliation: Ulm University
+  orcid: "https://orcid.org/0000-0001-5767-7125"
+version: 1.0.0
 doi: 10.5281/zenodo.21889952
 repository-code: https://github.com/CTTIR/phenoscapR
 url: https://cttir.github.io/phenoscapR/
@@ -14,4 +23,4 @@ license: MIT
 identifiers:
 - type: doi
   value: 10.5281/zenodo.21889952
-  description: Zenodo DOI (reserved; resolves once the record is published)
+  description: Zenodo DOI

@@ -9,7 +9,7 @@
 [![Lifecycle: experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
 <!-- badges: end -->
 
-Zenodo DOI reserved for the release: `10.5281/zenodo.21889952` (not yet published).
+Zenodo DOI: `10.5281/zenodo.21889952`
 
 **phenoscapR** provides a complete toolkit for reading, processing, analysing,
 and visualising single-cell spatial biology data from multiplexed imaging
@@ -211,7 +211,9 @@ Bug reports and feature requests are welcome at
 
 ## Authors
 
-- **R. Heller** (author, maintainer; Ulm University) — 
+- **R. Heller** (author, maintainer; Ulm University) — [ORCID 0000-0001-8006-9742](https://orcid.org/0000-0001-8006-9742)
+- **E. Chteinberg** (author; Ulm University) — [ORCID 0000-0002-9231-9291](https://orcid.org/0000-0002-9231-9291)
+- **H. Witte** (author; Ulm University) — [ORCID 0000-0001-5767-7125](https://orcid.org/0000-0001-5767-7125)
 
 ## Citation
 
@@ -219,16 +221,16 @@ Bug reports and feature requests are welcome at
 citation("phenoscapR")
 ```
 
-> R. Heller (2026). phenoscapR: Read, Analyse, and Visualise
-> Single-Cell Spatial Biology Data. R package version 1.0.1.
+> R. Heller, E. Chteinberg, H. Witte (2026). phenoscapR: Read, Analyse, and Visualise
+> Single-Cell Spatial Biology Data. R package version 1.0.0.
 > <https://cttir.github.io/phenoscapR/>
 
 ```bibtex
 @Manual{,
   title = {phenoscapR: Read, Analyse, and Visualise Single-Cell Spatial Biology Data},
-  author = {R. Heller},
+  author = {R. Heller and E. Chteinberg and H. Witte},
   year = {2026},
-  note = {R package version 1.0.1},
+  note = {R package version 1.0.0},
   url = {https://cttir.github.io/phenoscapR/},
 }
 ```

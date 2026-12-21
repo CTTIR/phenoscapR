@@ -1,16 +1,14 @@
-## README URL correction (24 November 2026)
-
-The reserved Zenodo DOI is now shown as plain text, without a DOI link or
-badge. R's URL extraction confirms that the README no longer exposes the
-unpublished DOI as a URL. The DOI-related findings below describe earlier
-checks, before this correction; the reservation has not been published.
-
 ## Submission
 
-This is a new submission (phenoscapR 1.0.1).
+This is a new submission (phenoscapR 1.0.0).
 
 ## Test environments
 
+* Local: Ubuntu 26.04.1 LTS (x86_64-pc-linux-gnu), R 4.6.2, 21 December
+  2026: `R CMD check --as-cran` on the built 1.0.0 source tarball, with all
+  suggested packages installed, including PDF and HTML manual checks:
+  0 errors, 0 warnings, 1 note (new submission; suggested packages from
+  `Additional_repositories`).
 * Local: macOS (aarch64-apple-darwin), R 4.6.1, 14 November 2026:
   full `R CMD check --as-cran` on the built source tarball, including
   PDF manual compilation with TinyTeX (TeX Live 2026) and HTML manual
@@ -38,11 +36,6 @@ This is a new submission (phenoscapR 1.0.1).
   `Additional_repositories` and are used only conditionally. Examples, tests
   and vignettes check for them with `requireNamespace()` or
   `skip_if_not_installed()`, and the package works without them.
-
-  The incoming check also reports the DOI badge in `README.md`
-  (<https://doi.org/10.5281/zenodo.21889952>) as not found. This DOI is
-  reserved for this version and resolves once the archive record is published
-  with the release.
 
 ## Additional notes
 

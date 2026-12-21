@@ -1,12 +1,23 @@
 {
   "upload_type": "software",
   "title": "phenoscapR: Read, Analyse, and Visualise Single-Cell Spatial Biology Data",
-  "version": "1.0.1",
+  "version": "1.0.0",
   "description": "<p>Tools for importing, processing, analysing, and visualising single-cell spatial biology data from multiplexed imaging platforms. Supports cell-table quality control, marker normalisation, phenotype summaries, spatial neighbourhood statistics, and explicit sample and coordinate-frame registries. Patient-level inference enumerates label allocations for declared contrasts and retains unavailable hypotheses when adjusting for multiple testing. Grouped summaries expose missingness, eligibility, and denominator provenance. Optional canonical cell-table import uses 'cellspecR' https://github.com/CTTIR/cellspecR; optional Self-Organizing Nebulous Growths embeddings use 'songR' https://github.com/CTTIR/songR. Both optional packages are available from the CTTIR R-universe, https://cttir.r-universe.dev.</p>",
   "creators": [
     {
       "name": "Heller, R.",
-      "affiliation": "Ulm University"
+      "affiliation": "Ulm University",
+      "orcid": "0000-0001-8006-9742"
+    },
+    {
+      "name": "Chteinberg, Emil",
+      "affiliation": "Ulm University",
+      "orcid": "0000-0002-9231-9291"
+    },
+    {
+      "name": "Witte, Hanno",
+      "affiliation": "Ulm University",
+      "orcid": "0000-0001-5767-7125"
     }
   ],
   "contributors": [],
@@ -29,6 +40,5 @@
       "scheme": "url",
       "resource_type": "software"
     }
-  ],
-  "notes": "Release candidate metadata. Not yet published."
+  ]
 }
