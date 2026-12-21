@@ -16,9 +16,19 @@ test_that("no study-specific names occur in package code, tests or documentation
   }))
   top <- file.path(pkg_root, c("DESCRIPTION", "NEWS.md", "README.md", "README.Rmd", "_pkgdown.yml"))
   files <- c(files, top[file.exists(top)])
+  # Lines matching .github/private-terms-allow (author metadata of consenting
+  # co-authors) are left out, as in the shared CI scan.
+  allow_file <- file.path(pkg_root, ".github", "private-terms-allow")
+  allow <- if (file.exists(allow_file)) {
+    a <- readLines(allow_file, warn = FALSE, encoding = "UTF-8")
+    a[!grepl("^\\s*(#|$)", a)]
+  } else {
+    character()
+  }
   hits <- unlist(lapply(files, function(f) {
     lines <- readLines(f, warn = FALSE, encoding = "UTF-8")
     which_hit <- grep(private, lines, perl = TRUE)
+    for (a in allow) which_hit <- which_hit[!grepl(a, lines[which_hit], perl = TRUE)]
     if (length(which_hit)) paste0(sub(paste0("^", pkg_root, "/?"), "", f), ":", which_hit) else character()
   }), use.names = FALSE)
   if (is.null(hits)) hits <- character()
