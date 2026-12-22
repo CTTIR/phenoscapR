@@ -1,5 +1,8 @@
 # Advanced Capabilities
 
+Package maintainer R. Heller ([ORCID
+0000-0001-8006-9742](https://orcid.org/0000-0001-8006-9742))
+
 ![phenoscapR logo](figures/logo.svg)![phenoscapR
 logo](figures/logo-dark.svg)
 
